@@ -1,0 +1,14 @@
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/bin/Debug/net9.0/EntityFrameworkHw4.deps.json
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/bin/Debug/net9.0/EntityFrameworkHw4.runtimeconfig.json
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/bin/Debug/net9.0/EntityFrameworkHw4.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/bin/Debug/net9.0/EntityFrameworkHw4.pdb
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.csproj.AssemblyReference.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.AssemblyInfoInputs.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.AssemblyInfo.cs
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.csproj.CoreCompileInputs.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/refint/EntityFrameworkHw4.dll
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.pdb
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/EntityFrameworkHw4.genruntimeconfig.cache
+/Users/burhanorucov/Documents/STEP/EntityFramework/EntityFrameworkHw4/EntityFrameworkHw4/obj/Debug/net9.0/ref/EntityFrameworkHw4.dll
